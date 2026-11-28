@@ -10,7 +10,7 @@
 ![WorkBuddy](https://img.shields.io/badge/WorkBuddy-Skill-2878C8?style=flat-square)
 [![GitHub Stars](https://img.shields.io/github/stars/ZhangLiang-cn/AIBOT-Bazi?style=flat-square)](https://github.com/ZhangLiang-cn/AIBOT-Bazi/stargazers)
 
-[功能介绍](#核心功能) · [安装说明](#安装与运行) · [使用示例](#使用示例) · [产品系列](#aibot--产品系列) · [社区与官网](#社区与官网)
+[**下载原版 ZIP**](https://github.com/ZhangLiang-cn/AIBOT-Bazi/raw/main/downloads/AIBOT-Bazi-v1.0.8.zip) · [功能介绍](#核心功能) · [安装说明](#安装与运行) · [使用示例](#使用示例) · [产品系列](#aibot--产品系列) · [社区与官网](#社区与官网)
 
 </div>
 
@@ -21,7 +21,7 @@
 天机阁 · 四柱八字 是 AIBOT 研发与探索旗下的 WorkBuddy 技能项目。传统子平法命局排盘与分层解读。
 
 > [!NOTE]
-> 已恢复的原版版本为 v1.0.8。当前为仓库发布准备阶段；源码及安装包上传完成前，本页不提供无效的下载链接。
+> 原版 v1.0.8 源码及 WorkBuddy 安装包已收录。**[直接下载安装包](https://github.com/ZhangLiang-cn/AIBOT-Bazi/raw/main/downloads/AIBOT-Bazi-v1.0.8.zip)**。完整原版使用说明：[查看文档](docs/原版使用说明.md)。
 
 ## 核心功能
 
@@ -38,7 +38,7 @@
 
 - 产品类型：WorkBuddy 技能（Skill）。
 - 运行环境：Node.js 20+、npm；依赖需授权安装及验收。
-- 完整原版安装 ZIP 就绪并上传后，在 WorkBuddy 的对应专家或技能入口导入。安装第三方依赖前应获得用户授权。
+- [下载原版安装 ZIP](https://github.com/ZhangLiang-cn/AIBOT-Bazi/raw/main/downloads/AIBOT-Bazi-v1.0.8.zip)，在 WorkBuddy 的对应技能入口导入。安装第三方依赖前应获得用户授权。
 
 ## 使用示例
 
@@ -50,7 +50,7 @@
 
 仅供传统文化研究与娱乐，不保证现实预测。保留 lunar-javascript 许可；未知出生时辰不补造。
 
-本项目与 WorkBuddy 平台无隶属或官方背书关系。源码的再分发许可以实际上传的原始许可文件为准，第三方组件按各自许可使用。
+本项目与 WorkBuddy 平台无隶属或官方背书关系。本项目源码已公开可查看；原项目 package.json 标注 UNLICENSED，尚未授权第三方修改或再发布。第三方组件按各自许可使用。
 
 ## AIBOT · 产品系列
 
