@@ -42,7 +42,7 @@
 
 ## 使用边界与许可
 
-原项目 package.json 标注 UNLICENSED，尚未授权第三方修改或再发布；保留 lunar-javascript 许可。仅供传统文化研究及娱乐，不保证现实预测。
+本仓库原创代码采用 MIT License（见 LICENSE）；lunar-javascript 及其他第三方依赖保留各自许可证与版权声明。仅供传统文化研究及娱乐，不保证现实预测。
 
 本项目与 WorkBuddy 平台无隶属或官方背书关系；第三方组件按各自许可使用。客户端兼容性以实际安装运行结果为准。
 
