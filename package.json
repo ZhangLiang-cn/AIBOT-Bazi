@@ -3,7 +3,7 @@
   "version": "1.0.8",
   "private": true,
   "description": "四柱八字-天机阁｜传统命理排盘与深度分析技能",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "dependencies": {
     "lunar-javascript": "1.7.7"
   }
